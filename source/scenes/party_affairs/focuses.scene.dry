@@ -79,67 +79,67 @@ Gerade wenn es erneut zu einem Stellungskrieg kommt ist es wichtig für die hart
 
 Was sollte unsere 2. Priorität sein Sir?
 
-- @disciplin: Die Disziplin der Truppe ist am wichtigsten.
-- @creativity: Die Kreativität der Truppe muss vor allem gefördert werden.
-- @physical: Jeder einzelne muss körperlich fit sein.
-- @efficiency: Wir müssen in Operationen effizienter werden.
-- @largefight: Wir werden alte Strategien neu aufgreifen und große Formationsangriffe trainieren
-- @smallfight: Es ist Zeit unsere Armee an neue Bedingungen anzupassen, sie sollte in kleineren Gruppen trainieren.
-- @loyalty: Die Truppe muss einhundert Prozent loyal sein und ihren Offizieren fragenlos gehorchen.
-- @strategy: Strategie muss auch an niedrigere Positionen vermittelt werden.
-- @instict: Der Führungsinstinkt von unseren Männern sollte gefördert werden.
-- @trenchcombat: Die Gräbenschlachten des Weltkrieges sollten nicht vergessen werden. 
+- @disciplin1: Die Disziplin der Truppe ist am wichtigsten.
+- @creativity1: Die Kreativität der Truppe muss vor allem gefördert werden.
+- @physical1: Jeder einzelne muss körperlich fit sein.
+- @efficiency1: Wir müssen in Operationen effizienter werden.
+- @largefight1: Wir werden alte Strategien neu aufgreifen und große Formationsangriffe trainieren
+- @smallfight1: Es ist Zeit unsere Armee an neue Bedingungen anzupassen, sie sollte in kleineren Gruppen trainieren.
+- @loyalty1: Die Truppe muss einhundert Prozent loyal sein und ihren Offizieren fragenlos gehorchen.
+- @strategy1: Strategie muss auch an niedrigere Positionen vermittelt werden.
+- @instict1: Der Führungsinstinkt von unseren Männern sollte gefördert werden.
+- @trenchcombat1: Die Gräbenschlachten des Weltkrieges sollten nicht vergessen werden. 
 
-@disciplin
+@disciplin1
 view-if: focus_1 != "disciplin"
 on-arrival: reichswehr_loyalty += 0.03; center_dissent -= 2; focus_2 = "disciplin"
 
 Die Konservativen schätzen die wiedereinkerende, rigide Disziplin und Loyalität zur militärischen Führung wird gefördert.
 
-@creativity
+@creativity1
 view-if: focus_1 != "creativity"
 on-arrival: reform += 0.5; center_dissent += 1; focus_2 = "creativity"
 
 Die Reichswehr fördert kreative Problemlösung, welche in der langen Sicht fähigere Offiziere hervorbringen soll [? if focus_1 != "disciplin" or focus_2 != "disciplin" or focus_3 != "disciplin", nur einige wenige Konservative sind der Meinung statt kreativität sollte Disziplin gefördert werden. ?]
 
-@physical
+@physical1
 view-if: focus_1 != "physical"
 on-arrival: focus_2 = "physical"
 
 Auch wenn der offizielle Fokus nun stärker auf physischer Fitness liegt, sind Änderungen nur schwach spürbar, denn schliesslich setzen die Ausbilder schon von alleine einen starken Fokus auf eben jene Fitness. 
 
-@efficiency
+@efficiency1
 view-if: focus_1 != "efficiency"
 on-arrival: focus_2 = "efficiency"; reform += 0.5
 
 Die Effizienz der Truppe steigt durch sogenannte "Kriegsspiele" in denen die Truppe in raschen bewegten Zügen in das Zielgebiet stößt und sofort wieder heraus zieht. Bereits vor dem Weltkrieg wurden diese "Kriegspiele" offiziel ausgeführt. Wir sezten diese Tradition fort.
 
-@largefight
+@largefight1
 view-if: focus_1 != "largefight"
 on-arrival: focus_2 = "largefight"; reform -= 1; center_dissent -= 5
 
 Die alten Strategien des 1. Weltkrieges werden aufgegriffen indem große Fronten aufeinander treffen, manch einer wird an die Schlachten in der Kaiserzeit erinnert.
 
-@smallfight
+@smallfight1
 view-if: focus_1 != "smallfight"
 on-arrival: focus_2 = "smallfight"; reform += 0.5; left_dissent += 2
 
 Mit der Doktrin des Bewegungskriegs wird die Anzahl der Männer pro Mannschaft verkleinert. So können sich einzelne Mannschaften schneller unabhängig voneinander bewegen. Einige schätzen die Abwendung von den großen Konflikten des weltkrieges nicht.
 
 
-@loyalty 
+@loyalty1
 view-if: focus_1 != "loyalty"
 on-arrival: focus_2 = "loyalty"; reichswehr_loyalty += 0.08; labor_dissent += 3
 
 "Loyalität bis in den Tot!" heißt die Parole und tatsächlich steigt die Loyalität der Truppe zu ihren Offizieren, jedoch zeigen sich Pragmatisten der Heerführung gegenüber verunsichert.
 
-@strategy
+@strategy1
 view-if: focus_1 != "strategy"
 on-arrival: focus_2 = "strategy"; reform += 0.5; reichswehr_loyalty += 0.02
 
 Mithilfe von Sandmodellen und theoretischen Aufgaben kann das Verständnis von Strategie bei niedrigeren Soldaten verbessert werden. Viele Konservative sind der Meinung Strategie sei bei normalen Soldaten verloren. Doch sehen viele ihre Chance zum Aufstieg und die Truppe als solche wird effizienter.
 
-@instict
+@instict1
 view-if: focus_1 != "instinct"
 on-arrival: focus_2 = "instinct"; reform += 0.5
 
@@ -156,73 +156,72 @@ Gerade wenn es erneut zu einem Stellungskrieg kommt ist es wichtig für die hart
 
 Und unser 3. Fokus?
 
-- @disciplin: Die Disziplin der Truppe ist am wichtigsten.
-- @creativity: Die Kreativität der Truppe muss vor allem gefördert werden.
-- @physical: Jeder einzelne muss körperlich fit sein.
-- @efficiency: Wir müssen in Operationen effizienter werden.
-- @largefight: Wir werden alte Strategien neu aufgreifen und große Formationsangriffe trainieren
-- @smallfight: Es ist Zeit unsere Armee an neue Bedingungen anzupassen, sie sollte in kleineren Gruppen trainieren.
-- @loyalty: Die Truppe muss einhundert Prozent loyal sein und ihren Offizieren fragenlos gehorchen.
-- @strategy: Strategie muss auch an niedrigere Positionen vermittelt werden.
-- @instict: Der Führungsinstinkt von unseren Männern sollte gefördert werden.
-- @trenchcombat: Die Gräbenschlachten des Weltkrieges sollten nicht vergessen werden. 
+- @disciplin2: Die Disziplin der Truppe ist am wichtigsten.
+- @creativity2: Die Kreativität der Truppe muss vor allem gefördert werden.
+- @physical2: Jeder einzelne muss körperlich fit sein.
+- @efficiency2: Wir müssen in Operationen effizienter werden.
+- @largefight2: Wir werden alte Strategien neu aufgreifen und große Formationsangriffe trainieren
+- @smallfight2: Es ist Zeit unsere Armee an neue Bedingungen anzupassen, sie sollte in kleineren Gruppen trainieren.
+- @loyalty2: Die Truppe muss einhundert Prozent loyal sein und ihren Offizieren fragenlos gehorchen.
+- @strategy2: Strategie muss auch an niedrigere Positionen vermittelt werden.
+- @instict2: Der Führungsinstinkt von unseren Männern sollte gefördert werden.
+- @trenchcombat2: Die Gräbenschlachten des Weltkrieges sollten nicht vergessen werden. 
 
-@disciplin
+@disciplin2
 view-if: focus_1 != "disciplin" and focus_2 != "disciplin"
 on-arrival: reichswehr_loyalty += 0.03; center_dissent -= 2; focus_3 = "disciplin"
 
 Die Konservativen schätzen die wiedereinkerende, rigide Disziplin und Loyalität zur militärischen Führung wird gefördert.
 
-
-@creativity
+@creativity2
 view-if: focus_1 != "creativity" and focus_2 != "creativity"
 on-arrival: reform += 0.5; center_dissent += 1; focus_3 = "creativity"
 
 Die Reichswehr fördert kreative Problemlösung, welche in der langen Sicht fähigere Offiziere hervorbringen soll [? if focus_1 != "disciplin" or focus_2 != "disciplin" or focus_3 != "disciplin", nur einige wenige Konservative sind der Meinung statt kreativität sollte Disziplin gefördert werden. ?]
 
-@physical
+@physical2
 view-if: focus_1 != "physical" and focus_2 != "physical"
 on-arrival: focus_3 = "physical"
 
 Auch wenn der offizielle Fokus nun stärker auf physischer Fitness liegt, sind Änderungen nur schwach spürbar, denn schliesslich setzen die Ausbilder schon von alleine einen starken Fokus auf eben jene Fitness. 
 
-@efficiency
+@efficiency2
 view-if: focus_1 != "efficiency" and focus_2 != "efficiency"
 on-arrival: focus_3 = "efficiency"; reform += 0.5
 
 Die Effizienz der Truppe steigt durch sogenannte "Kriegsspiele" in denen die Truppe in raschen bewegten Zügen in das Zielgebiet stößt und sofort wieder heraus zieht. Bereits vor dem Weltkrieg wurden diese "Kriegspiele" offiziel ausgeführt. Wir sezten diese Tradition fort.
 
-@largefight
+@largefight2
 view-if: focus_1 != "largefight" and focus_2 != "largefight"
 on-arrival: focus_3 = "largefight"; reform -= 1; center_dissent -= 5
 
 Die alten Strategien des 1. Weltkrieges werden aufgegriffen indem große Fronten aufeinander treffen, manch einer wird an die Schlachten in der Kaiserzeit erinnert.
 
-@smallfight
+@smallfight2
 view-if: focus_1 != "smallfight" and focus_2 != "smallfight"
 on-arrival: focus_3 = "smallfight"; reform += 0.5; left_dissent += 2
 
 Mit der Doktrin des Bewegungskriegs wird die Anzahl der Männer pro Mannschaft verkleinert. So können sich einzelne Mannschaften schneller unabhängig voneinander bewegen. Einige schätzen die Abwendung von den großen Konflikten des weltkrieges nicht.
 
-@loyalty 
+@loyalty2 
 view-if: focus_1 != "loyalty" and focus_2 != "loyalty"
 on-arrival: focus_3 = "loyalty"; reichswehr_loyalty += 0.08; labor_dissent += 3
 
 "Loyalität bis in den Tot!" heißt die Parole und tatsächlich steigt die Loyalität der Truppe zu ihren Offizieren, jedoch zeigen sich Pragmatisten der Heerführung gegenüber verunsichert.
 
-@strategy
+@strategy2
 view-if: focus_1 != "strategy" and focus_1 != "strategy"
 on-arrival: focus_3 = "strategy"; reform += 0.5; reichswehr_loyalty += 0.02
 
 Mithilfe von Sandmodellen und theoretischen Aufgaben kann das Verständnis von Strategie bei niedrigeren Soldaten verbessert werden. Viele Konservative sind der Meinung Strategie sei bei normalen Soldaten verloren. Doch sehen viele ihre Chance zum Aufstieg und die Truppe als solche wird effizienter.
 
-@instict
+@instict2
 view-if: focus_1 != "instinct" and focus_2 != "instinct"
 on-arrival: focus_3 = "instinct"; reform += 0.5
 
 Durch die Konzentrierung auf das Individuelle führen und Fertigkeiten, wird Wettbewerb angeregt und die Soldaten machen sich selbst Gedanken, wodurch sie eigenständiger werden. 
 
-@trenchcombat
+@trenchcombat2
 view-if: focus_1 != "trenchcombat" and focus_2 != "trenchcombat"
 on-arrival: focus_3 = "trenchcombat"; reform -= 0.5; center_dissent -= 2
 
