@@ -145,7 +145,7 @@ on-arrival: focus_2 = "instinct"; reform += 0.5
 
 Durch die Konzentrierung auf das Individuelle führen und Fertigkeiten, wird Wettbewerb angeregt und die Soldaten machen sich selbst Gedanken, wodurch sie eigenständiger werden. 
 
-@trenchcombat
+@trenchcombat1
 view-if: focus_1 != "trenchcombat"
 on-arrival: focus_2 = "trenchcombat"; reform -= 0.5; center_dissent -= 2
 
