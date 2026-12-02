@@ -1,0 +1,35 @@
+title: Die Frage der Freikorps. 
+new-page: true
+subtitle: Ein weiteres Ultimatum...
+view-if: year = 1921 and month = 11
+max-visits: 1
+face-image: img/Dollfuss.jpg
+tags: event
+
+= Die Frage der Freikorps
+
+Nach den Attentaten auf Fehrenbach, Paasche, Gareis und vielen mehr, hat sich eine starke Apathie im In- und Ausland, gegenüber reaktionären militarisierten Verbänden und sogar der Reichswehr gebildet. Man kann somit nicht von zunehmender Stabilität reden, die die Kampfverbände mit sich gebracht haben. Die Alliierten haben mit dem Londoner Ultimatum auch ein Ultimatum in Sachen Freikorps gestellt. Bis zum Ende des Jahres müssen wir, wie in Versailles beschrieben, alle paramilitärischen Gruppen auflösen. Ludendorffisten und Konservative sind stark dagegen, dies zu tun, wobei die Ersteren sogar für eine Integration der Freikorps in die Armee einstehen. Reformer lehnen eine solche Idee ab, sie befürchten einen weitere Politisierung und einen Disziplinverlust, ganz zu schweigen von dem Vertrauensverlust der Allierten.
+
+- @police-cooperation: Wir sollten die Freikorps wie von uns erwartet auflösen oder entwaffnen und mit der Sicherheitspolizei zusammenarbeiten, um sicherzustellen, dass dies auch tatsächlich passiert. 
+- @nopolice-cooperation:  Wir sollten die Freikorps pro forma entwaffnen, dies aber komplett der Sicherheitspolizei überlassen
+- @warnfreikorps: Wir sollten auf Konservative hören, indem wir so lange wie möglich verzögern und die Freikorps vor der Sicherheitspolizei warnen
+- @intregration: Wir sollten dies nutzen, um im Geheimen eine 2., geheime Reichswehr aufzubauen.
+
+@police-cooperation
+on-arrival: west_relations += 1; center_dissent += 5, left_dissent += 8, fk_relations -= 30, fk_militancy = 0; fk_strength = 0; spd_relations += 2; seeckt_left += 1;  cabinet_popularity += 2; ddp_relations += 1; z__relations += 2, spd_relations += 2; dnvp_relations -= 3
+
+Die effiziente Zusammenarbeit von Polizei und Reichswehr führt zu einem schnellen Verbot und Waffenbeschlagnehmungen, jedoch sind Konservative in- und außerhalb der Reichswehr bestürzt und unsere Beziehungen zu den Rechtsparteien leidet stark. Die Regierung unter Wirth jedoch gewinnt stark an Vertrauen in uns.
+
+@nopolice-cooperation
+on-arrival: fk_militancy = 0.2; fk_strength = 80; center_dissent +1; left_dissent +3; fk_relations -= 14
+
+Ohne die Hilfe der Reichswehr hat die Sicherheitspolizei nicht wenige Probleme mit der großen Anzahl an Freikorps umzugehen. Gleichzeitig sind die Überbleibsel dieser uns gegenüber nun umso feindlicher eingestellt. 
+
+@warnfreikorps
+on-arrival: labor_strength -= 2; center_strength += 2; ludendorffist_dissent -= 2; conservative_dissent -= 4; fk_relations += 6; fk_strength = 140; fk_militancy = 0.4; seeckt_left -= 1; seeckt_right += 1; cabinet_popularity -= 2; ddp_relations -= 2; z__relations -= 2, spd_relations -= 2; dnvp_relations += 2
+
+Die Freikorps sind positiv überascht über unsere Kooperation und bereiten sich auf die Sicherheitspolizei vor. Diese gelangt nur an einen Teil der Waffen und viele Freikorp-Verbände bleiben im Untergrund aktiv. Als Gewalt nur kurz darauf erneut aufflammt muss man sich fragen ob diese Entscheidung richtig war...
+
+@intregration
+on-arrival: freikorps_black = 1
+go-to: black-reichswehr
