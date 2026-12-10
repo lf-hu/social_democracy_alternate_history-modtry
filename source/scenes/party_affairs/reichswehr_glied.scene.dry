@@ -1,0 +1,29 @@
+title: Gliederung der Reichswehr
+new-page: true
+is-card: true
+tags: party_affairs
+view-if: year <= 1919 and month <= 7 and plan < 3
+
+= Gliederung der Reichswehr
+
+[? if plan = 0 : Ich sollte einen Plan ausarbeiten, was die Gliederung des Armee-Kommandos angeht.]
+
+[? if plan >= 1 : Noske muss von dem Plan überzeugt werden!]
+
+- @develop_plan: An die Arbeit...
+- @convince_noske: Das wird ein hartes Stück Arbeit.
+
+@develop_plan
+view-if: plan = 0
+on-arrival: plan = 1
+
+Seeckt entwirft einen Plan, in welchem die verschiedenen Departments und Kommandeure direkt unter einem Reichswehrminister ohne Befehlsgewalt organisiert sind. Dadurch würde die Reichswehr nicht direkt von der Bürokratie des Ministeriums befallen und die Idee des Generalstabs bliebe bestehen.
+
+Als er den Plan Noske vorstellt, wird dieser jedoch stark von Reinhardt kritisiert, welcher einen Plan bevorzugt, in dem ein „Chef der Heeresleitung“, der einem Reichswehrminister mit Befehlsgewalt unterstellt ist, über den Departments steht.
+
+@convince_noske
+view-if: plan >= 1 and plan < 3
+on-arrival: plan += 1
+
+[? if plan = 2 : Noske bleibt zwar stur, scheint aber ein wenig interessierter an deinem Plan zu sein.]
+[? if plan = 3 : Noske lenkt nun stärker ein, er scheint durchaus kompromissbereit zu sein.]
