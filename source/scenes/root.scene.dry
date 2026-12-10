@@ -118,6 +118,9 @@ Q.dvfp_relation = 20;
 Q.spd_relation = 40;
 Q.industrials_relation = 50;
 Q.uspd_relation = 40;
+Q.locarno = 0;
+Q.industrials_soviet = 0;
+Q.soviet_progress = 0;
 
 Q.kpd_leader = "Luxemburg";
 // alternative is the Conciliators as party leader
