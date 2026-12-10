@@ -588,6 +588,8 @@ Q.freikorpencour_seen = 0;
 Q.freikorps_black = 0;
 Q.black_reichswehr = 0;
 Q.plan = 0;
+Q.black_reichswehr_strength = 0
+Q.weapons = 0
 
 // all the initial advisors are conservatives.
 Q.wels_advisor = 1; // Otto Wels
