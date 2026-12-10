@@ -1,23 +1,25 @@
-title: Industrielle in Russland
+
+title: Industrielle Kontakte
 new-page: true
 is-card: true
 tags: party_affairs
-view-if: year >= 1920 and industrials_soviet < 4
+view-if: year >= 1920 
 
-= Industrielle in Russland
+= Industrielle Kontakte
 
-Wir sollten Industrielle einladen. Womöglich könnten wir sie für unser Russisches Projekt gewinnen?
+Wir sollten Industrielle einladen. Womöglich könnten wir sie für unser Russisches Projekt gewinnen? Oder wir könnten ihnen andere Verträge anbieten? Dabei müssen wir aber auch aufpassen das Versailles uns davon abhält zu viele Waffen zu besitzen.
 
-- @industrials_unavailable: Was sagen Vögler, Stinnes und Co.?
-- @industrials_initial: Was sagen Vögler, Stinnes und Co.?
-- @industrials_stage1: Rapallo ist unterzeichnet, es ist Zeit unsere Kontakte zu Industriellen zu nutzen.
-- @industrials_stage2: Weiterer Ausbau der Russischen Fabriken wird dem Militär helfen, wir sollten Junker und Thyssen kontaktieren.
-- @industrials_stage3: Weiterer Ausbau wird kritisch sein um auserhalb von Versailles standhaft zu sein.
+- @industrials_unavailable: Was sagen Vögler, Stinnes und Co. zu einer Partnerschaft mit Russland?
+- @industrials_initial: Was sagen Vögler, Stinnes und Co. zu einer Partnerschaft mit Russland?
+- @industrials_stage1: Rapallo ist unterzeichnet, es ist Zeit unsere Kontakte zu Industriellen zu nutzen und in Russland militärische Basen zu errichten.
+- @industrials_stage2: Weiterer Ausbau der Russischen Fabriken wird dem Militär helfen, wir sollten Junkers und Thyssen kontaktieren.
+- @industrials_stage3: Weiterer Ausbau wird kritisch sein, um außerhalb von Versailles standhaft zu sein.
+- @army_contracts: Die Armee braucht Waffen und Industrielle können diese produzieren...
 
 @industrials_unavailable
 view-if: rapallo = 0 and industrials_relations < 2
 
-Industrielle werden keine Verhandlungen mit einem unzuverlässigen Partner führen. Womöglich sollten wir zunächst näher mit ihnen arbeiten damit sie uns als Partner sehen.
+Industrielle werden keine Verhandlungen mit einem unzuverlässigen Partner führen. Womöglich sollten wir zunächst näher mit ihnen arbeiten, damit sie uns als Partner sehen.
 
 @industrials_initial
 view-if: rapallo = 0 and industrials_relations >= 2
@@ -37,9 +39,61 @@ on-arrival: industrials_soviet += 1; risk += 0.25
 
 Industrielle benutzen bereits bestehende Kontakte, um den Aufbau der Waffenproduktion in der Sowjetunion weiter zu unterstützen. Firmen wie Junkers und Thyssen machen sich dabei einen Namen.
 
-
 @industrials_stage3
 view-if: rapallo = 1 and industrials_relations >= 2 and industrials_soviet >= 2
 on-arrival: industrials_soviet += 1; risk += 0.5
 
 Die Industrie ist nun in der Sowjetunion stark ausgebaut und wir haben mehr Produkte, als tatsächlich benötigt werden, welche für den Export in die Sowjetrepubliken genutzt werden können. Industriell gesehen war die Operation ein Erfolg.
+
+
+@army_contracts
+
+Die Armee braucht Waffen und Industrielle können diese produzieren. Wir sollten versuchen, entsprechende Verträge abzuschließen.
+
+- @contracts_poor: Für ein nicht ganz geringes Entgelt können wir mehr oder weniger geheime Rüstungsverträge abschließen.
+- @contracts_normal: Für ein relativ geringes Entgelt können wir mehr oder weniger geheime Rüstungsverträge abschließen. Die Industriellen bringen uns gegenüber ein gewisses Maß an Vertrauen auf.
+- @contracts_good: Dank des hohen Vertrauens der Industrie in uns können wir Rüstungsverträge abschließen, welche nicht nur billig sind, sondern deren Zahlung auch weit in der Zukunft liegt.
+- @industrial_talk: Wir sollten ein paar freundliche Gespräche mit Stinnes, Thyssen und Co. führen und ihnen den Nutzen, den die Reichswehr für sie haben kann, erläutern.
+- @modindustrial_talk: Wir sollten ein paar freundliche Gespräche mit Siemens, Junker und Co. führen und ihnen den Nutzen, den die Reichswehr für sie haben kann, erläutern.
+- @black_reichswehr_pitch: Sicherlich sehen sie den Nutzen einer inoffiziellen Reichswehr ein?
+- @black_reichswehr_refusal: Industrielle sind nicht daran interessiert, ein Projekt zu fördern, in das sie kein Vertrauen haben.
+
+
+@contracts_poor
+view-if: industrials_relations = 0
+on-arrival: resources -= 2; weapons += 1
+
+Die Verträge werden abgeschlossen. Allerdings verlangen die Industriellen ein beträchtliches Entgelt für ihre Dienste.
+
+@contracts_normal
+view-if: industrials_relations >= 1
+on-arrival: resources -= 1; weapons += 1
+
+Die Verträge werden abgeschlossen. Die Industriellen zeigen sich kooperativ und verlangen nur ein vergleichsweise geringes Entgelt.
+
+@contracts_good
+view-if: industrials_relations >= 3
+on-arrival: industrials_relations += 1; weapons += 1
+
+Die Verträge werden abgeschlossen. Dank des hohen Vertrauens der Industriellen können wir die Zahlung weit in die Zukunft verschieben. Die Waffen sollten uns dennoch zeitnah zur Verfügung stehen.
+
+@industrial_talk
+on-arrival: industrials_relations += 1; seeckt_right += 0.5; dnvp_relations += 1
+
+Wir sollten die Industriellen regelmäßig einladen und ihnen die Vorteile einer engen Zusammenarbeit mit der Reichswehr erläutern. Langsam scheint sich ein gewisses Vertrauen aufzubauen. Die Industriellen knüpfen ebenfalls Kontakte zur DNVP...
+
+@modindustrial_talk
+on-arrival: industrials_relations += 1
+
+Wir sollten die Industriellen regelmäßig einladen und ihnen die Vorteile einer engen Zusammenarbeit mit der Reichswehr erläutern. Langsam scheint sich ein gewisses Vertrauen aufzubauen.
+
+@black_reichswehr_pitch
+view-if: black_reichswehr = 1 and industrials_relations >= 3
+on-arrival: black_reichswehr_strength += 1
+
+Das Konzept der Schwarzen Reichswehr ist durchaus interessant für viele Industrielle. Sie sehen ihre Firmen durch sozialistische paramilitärische Organisationen und die allgemeine Unruhe in Deutschland gefährdet. Gleichzeitig erkennen sie den Vorteil der kommenden Rüstungsverträge und betrachten ihre Unterstützung als eine Investition in die Zukunft – auch in Deutschlands Zukunft.
+
+@black_reichswehr_refusal
+view-if: black_reichswehr = 1 and industrials_relations < 3
+
+Die Industriellen sind nicht bereit, ein derart riskantes Projekt zu unterstützen. Sie sehen darin momentan mehr Gefahren als mögliche Vorteile.
