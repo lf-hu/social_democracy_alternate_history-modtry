@@ -1,0 +1,45 @@
+title: Industrielle in Russland
+new-page: true
+is-card: true
+tags: party_affairs
+view-if: year >= 1920 and industrials_soviet < 4
+
+= Industrielle in Russland
+
+Wir sollten Industrielle einladen. Womöglich könnten wir sie für unser Russisches Projekt gewinnen?
+
+- @industrials_unavailable: Was sagen Vögler, Stinnes und Co.?
+- @industrials_initial: Was sagen Vögler, Stinnes und Co.?
+- @industrials_stage1: Rapallo ist unterzeichnet, es ist Zeit unsere Kontakte zu Industriellen zu nutzen.
+- @industrials_stage2: Weiterer Ausbau der Russischen Fabriken wird dem Militär helfen, wir sollten Junker und Thyssen kontaktieren.
+- @industrials_stage3: Weiterer Ausbau wird kritisch sein um auserhalb von Versailles standhaft zu sein.
+
+@industrials_unavailable
+view-if: rapallo = 0 and industrials_relations < 2
+
+Industrielle werden keine Verhandlungen mit einem unzuverlässigen Partner führen. Womöglich sollten wir zunächst näher mit ihnen arbeiten damit sie uns als Partner sehen.
+
+@industrials_initial
+view-if: rapallo = 0 and industrials_relations >= 2
+on-arrival: soviet_progress += 1
+
+Gerne erklären sich Industrielle bereit, geschäftliche Beziehungen in die Sowjetunion aufzunehmen.
+
+@industrials_stage1
+view-if: rapallo = 1 and industrials_relations >= 2 and industrials_soviet = 0
+on-arrival: industrials_soviet += 1
+
+Durch die vor kurzem erfolgte Ratifizierung des Vertrags von Rapallo sind Industrielle enthusiastisch, engere Beziehungen in die Sowjetunion aufzunehmen und in unserem Sinne Waffenfabriken zu erbauen.
+
+@industrials_stage2
+view-if: rapallo = 1 and industrials_relations >= 2 and industrials_soviet = 1
+on-arrival: industrials_soviet += 1; risk += 0.25
+
+Industrielle benutzen bereits bestehende Kontakte, um den Aufbau der Waffenproduktion in der Sowjetunion weiter zu unterstützen. Firmen wie Junkers und Thyssen machen sich dabei einen Namen.
+
+
+@industrials_stage3
+view-if: rapallo = 1 and industrials_relations >= 2 and industrials_soviet >= 2
+on-arrival: industrials_soviet += 1; risk += 0.5
+
+Die Industrie ist nun in der Sowjetunion stark ausgebaut und wir haben mehr Produkte, als tatsächlich benötigt werden, welche für den Export in die Sowjetrepubliken genutzt werden können. Industriell gesehen war die Operation ein Erfolg.
