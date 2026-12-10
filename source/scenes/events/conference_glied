@@ -1,0 +1,37 @@
+title: Die Konferenz zur Gliederung der Reichswehr
+new-page: true
+is-card: true
+tags: events
+view-if: year = 1919 and month = 8
+card-image:
+max-visits: 1
+
+= Im Reichswehrministerium
+
+@health_bad
+view-if: doctor = 0
+
+Im August soll auf einer Konferenz endlich die Form des Armee-Kommandos festgelegt werden. Seeckt kann unglücklicherweise aufgrund starker Darmprobleme nicht teilnehmen.
+
+Am Ende der Konferenz steht fest: Reinhardts Plan wird fast unverändert übernommen. Ein herber Schlag für Seeckt.
+
+@health_good
+view-if: doctor = 1
+
+Ende August soll auf einer Konferenz endlich die Form des Armee-Kommandos festgelegt werden. Dank der Operation, welche einige Monate zuvor stattgefunden hat, kann Seeckt teilnehmen, wenn auch unter leichten Schmerzen.
+
+- @failure: Die Konferenz endet mit einer politischen Niederlage für Seeckt.
+- @success: Seeckt kann einen bedeutenden politischen Erfolg verbuchen.
+
+@failure
+view-if: plan >= 2
+on-arrival: cabinet_popularity -= 1
+
+Seeckt versucht zwar, seine Version einer Restrukturierung vorzubringen, muss jedoch machtlos zusehen, wie Reinhardt und Noske auf ihrer Agenda bestehen und diese schließlich mit nur kleinen Unterschieden übernommen wird.
+
+@success
+view-if: plan = 3 or (plan = 2 and cabinet_popularity >= 1 and Loyality_Reichswehr >= 3)
+on-arrival: reformist_strength += 5; center_dissent -= 1; reform += 2
+
+Es zahlt sich aus, Noske in den letzten Monaten hinterhertelefoniert, ja beinahe bedrängt zu haben. Am Ende findet sich zwar immer noch ein Chef der Heeresleitung an der Spitze der Armee, sie bleibt allerdings frei von Bürokratie, der Reichswehrminister hat keine Kommandogewalt und auch an anderen Stellen sind ganze Paragraphen aus Seeckts Vorschlag übernommen worden.
+
