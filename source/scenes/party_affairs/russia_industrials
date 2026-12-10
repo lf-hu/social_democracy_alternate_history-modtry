@@ -61,19 +61,19 @@ Die Armee braucht Waffen und Industrielle können diese produzieren. Wir sollten
 
 @contracts_poor
 view-if: industrials_relations = 0
-on-arrival: resources -= 2; weapons += 1
+on-arrival: resources -= 2; weapons += 1; risk +0.5 if weapons > 2
 
 Die Verträge werden abgeschlossen. Allerdings verlangen die Industriellen ein beträchtliches Entgelt für ihre Dienste.
 
 @contracts_normal
 view-if: industrials_relations >= 1
-on-arrival: resources -= 1; weapons += 1
+on-arrival: resources -= 1; weapons += 1; risk +0.5 if weapons > 2
 
 Die Verträge werden abgeschlossen. Die Industriellen zeigen sich kooperativ und verlangen nur ein vergleichsweise geringes Entgelt.
 
 @contracts_good
 view-if: industrials_relations >= 3
-on-arrival: industrials_relations += 1; weapons += 1
+on-arrival: industrials_relations += 1; weapons += 1; risk +0.5 if weapons > 2
 
 Die Verträge werden abgeschlossen. Dank des hohen Vertrauens der Industriellen können wir die Zahlung weit in die Zukunft verschieben. Die Waffen sollten uns dennoch zeitnah zur Verfügung stehen.
 
