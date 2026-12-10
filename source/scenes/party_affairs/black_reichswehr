@@ -1,0 +1,39 @@
+
+title: Eine Schwarze Reichswehr?
+new-page: true
+is-card: true
+tags: party_affairs
+view-if: year >= 1921 and black_reichswehr = 0
+#card-image: [not yet specified]
+
+= Eine Schwarze Reichswehr?
+
+Die Reichswehr ist durch den Versailler Vertrag stark eingeschränkt. Dennoch gibt es Möglichkeiten, die militärischen Kapazitäten Deutschlands im Geheimen auszubauen. Wir müssen entscheiden, ob wir diese Möglichkeiten nutzen wollen.
+
+- @black_existing: Wir sollten die Situation nutzen, um eine neue Art „Arbeiter-Brigade“ aufzustellen. So werden wir sie wenigstens offiziell nennen. Inoffiziell werden sie jedoch von Reichswehroffizieren trainiert und durch Industrielle mit Waffen und Vorräten versorgt werden.
+- @black_decline_existing: Wir sollten nichts tun, was Versailles so eindeutig verletzt.
+- @black_new: Wir brauchen eine Möglichkeit, unsere Truppe zu vergrößern, ohne dass die Alliierten etwas mitbekommen. Dafür werden wir eine neue Art „Arbeiter-Brigade“ aufstellen, so werden wir sie wenigstens offiziell nennen. Inoffiziell werden sie jedoch von Reichswehroffizieren trainiert und durch Industrielle mit Waffen und Vorräten versorgt werden.
+- @black_decline_new: Wir sollten nichts tun, was Versailles so eindeutig verletzt.
+
+@black_existing
+view-if: freikorps_black = 1
+on-arrival: black_reichswehr = 1; risk += 2; left_strength += 2; labor_strength -= 2; left_dissent -= 5; center_dissent -= 4
+
+Natürlich! Wir werden entsprechende Vorbereitungen treffen.
+
+@black_decline_existing
+view-if: freikorps_black = 1
+
+@freikorp_question
+
+@black_new
+view-if: freikorps_black = 0
+on-arrival: black_reichswehr = 1; risk += 1
+
+Natürlich! Wir werden entsprechende Vorbereitungen treffen.
+
+@black_decline_new
+view-if: freikorps_black = 0
+
+@veteranen
+go-to: veteransday
