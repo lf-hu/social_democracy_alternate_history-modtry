@@ -37,7 +37,7 @@ Q.old_demographics = 0;
 Q.use_decimals = 0;
 
 // party resources
-Q.resources = 2;
+Q.resources = 20;
 // party dues
 Q.dues = 2;
 
