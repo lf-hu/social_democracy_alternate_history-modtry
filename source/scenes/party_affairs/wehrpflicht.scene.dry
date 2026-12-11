@@ -8,40 +8,33 @@ max-visits: 2
 
 Wir brauchen eine professionelle Armee und müssen uns an die Bestimmungen des Versailler Vertrags halten.
 
-- @current_position: Dies ist unsere aktuelle Position.
-- @reform_position: Die erwartete Position aufgrund unseres Reformkurses und des alliierten Drucks.
+- @current_position: Wir brauchen keine Wehrpflicht! (Dies ist unsere aktuelle Position, welche mit Versailles übereinstimmt.)
 - @short_service: Wir sollten eine kurze Wehrpflicht für junge Menschen einführen.
-- @second_army: Wir benötigen eine zweite stehende Armee!
+- @second_army: Wir benötigen eine zweite stehende Armee... Allerdings wird diese nicht legal zu beschaffen sein.
 - @full_conscription: Es ist Zeit, eine offizielle und vollständige Wehrpflicht einzuführen!
 
 @current_position
-view-if: wehrpflicht = 0
-
-Dies ist unsere aktuelle Position: Eine professionelle, zahlenmäßig begrenzte Armee, die den Bestimmungen von Versailles entspricht.
-
-@reform_position
 on-arrival: reformist_strength += 1
+subtitle: Die historische Position
 
 Der Reformkurs und der anhaltende Druck der Alliierten machen diese Position zunehmend zur erwarteten Linie innerhalb der Regierung.
 
 @short_service
-on-arrival: risk += 3; cabinet_popularity -= 1; west_relations += 2; east += 1; labor_strength -= 3; labor_dissent += 2
-
-Eine sehr kurze Wehrpflicht von einigen Monaten für junge Menschen.
+choose-if: cabinet_popularity >= 4
+unavailable-subtitle: Das Kabinett ist sich unsicher ob eine solche Entscheidung klug wäre.
+on-arrival: risk += 2; cabinet_popularity -= 2; east += 1; labor_strength -= 3; labor_dissent += 2; reichswehr_strength += 50
 
 Dies wird unter dem Mantel einer „Grundausbildung“ für verschiedene Berufe durchgeführt, um das Land in Notsituationen wehrhafter zu machen. Natürlich ist eine solche Wehrpflicht jedoch schwer zu verbergen und dürfte die Aufmerksamkeit der Alliierten auf sich ziehen.
 
 @second_army
-view-if: black_reichswehr = 0
-
-Wir sollten inoffiziell beginnen, eine gewisse Art der Wehrpflicht einzuführen.
+choose-if: cabinet_popularity >= 4
+unavailable-subtitle: Das Kabinett ist sich unsicher ob eine solche Entscheidung klug wäre.
 
 Wir benötigen eine zweite stehende Armee, die außerhalb der offiziellen Reichswehr organisiert wird. So könnten wir unsere militärischen Kapazitäten erweitern, ohne die Beschränkungen von Versailles offen zu verletzen.
 
 go-to: black_reichswehr.scene.dry
 
 @full_conscription
-
-Es ist Zeit, eine offizielle und vollständige Wehrpflicht einzuführen!
+on-arrival: left_strength += 1
 
 Nach einem kurzen allgemeinen Gelächter wirst du wieder nach Hause geschickt, um auszuschlafen. Dies würde eine vermutliche direkte Invasion der Alliierten nach sich ziehen, und niemand ist so dumm, dies zu wollen.
