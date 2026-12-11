@@ -1,0 +1,48 @@
+title: Beziehungen zur Regierung
+new-page: true
+is-card: true
+tags: party_affairs
+max-visits: 2
+
+= Beziehungen zur Regierung
+
+Die Beziehungen zur politischen Führung sind für die Stellung der Reichswehr von großer Bedeutung. Wir sollten unsere Kontakte pflegen und unseren Einfluss auf die Regierung sichern und ausüben.
+
+- @president: Ich sollte persönlich mit dem Reichspräsidenten sprechen.
+- @government: Wir sollten uns mit der Regierung absprechen.
+- @independence: Wir sollten die Unabhängigkeit der Reichswehr betonen.
+- @future: Womöglich ist es Zeit, ein wenig an meine Zukunft nach der Armee zu denken …
+
+@president
+on-arrival: cabinet_popularity += 0.5; spd_relations += 1
+
+Ich sollte persönlich mit dem Reichspräsidenten sprechen.
+
+Ebert war schon immer einer der pragmatischeren Sozialdemokraten, ein Mann, der auch über seine eigene politische Ideologie hinausdenken kann. Das sorgt von linker Seite regelmäßig für Kritik. Über ihn kommt man außerdem am besten an das Kabinett heran.
+
+@government
+on-arrival: cabinet_popularity += 0.5
+
+Wir sollten uns näher an die Linie der Regierung halten.
+
+Eine engere Abstimmung mit der Regierung könnte die Stellung der Reichswehr stärken. Wir sollten darauf achten, dass unsere militärischen Interessen mit den politischen Zielen des Kabinetts vereinbar bleiben.
+
+@spd_government
+view-if: spd_gov = 1
+on-arrival: center_dissent += 3
+
+Die sozialdemokratische Regierung betrachtet unsere Annäherung mit Skepsis. Innerhalb konservativer Kreise der Reichswehr sorgt dieser Kurs für erheblichen Unmut.
+
+@independence
+on-arrival: reformist_strength += 1; center_dissent -= 3; cabinet_popularity -= 0.5
+
+Wir sollten die Unabhängigkeit der Reichswehr betonen.
+
+Die Reichswehr darf nicht zum Spielball wechselnder politischer Mehrheiten werden. Wir müssen unsere institutionelle Eigenständigkeit bewahren und deutlich machen, dass militärische Angelegenheiten nicht von parteipolitischen Interessen abhängig sein dürfen.
+
+@future
+on-arrival: popularity += 1
+
+Womöglich ist es Zeit, ein wenig an meine Zukunft nach der Armee zu denken …
+
+Seeckt nutzt verschiedene Kontakte und seinen persönlichen Assistenten Schleicher, um eine für ihn passende Stelle als Botschafter oder Politiker zu finden. Seine Möglichkeiten außerhalb der Reichswehr beginnen sich langsam zu erweitern.
