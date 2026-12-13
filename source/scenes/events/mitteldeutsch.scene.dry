@@ -23,7 +23,7 @@ Wie sollten wir reagieren?
 
 @coordinate
 on-arrival: cabinet_popularity += 1; center_dissent += 1; rfb_militancy -= 0.1
-
+subtitle: Historisch korrekt
 Die Reichswehr unterstützt die Sicherheitspolizei bei der Durchführung der Operation. Durch die enge Zusammenarbeit können die Aufständischen relativ schnell zurückgedrängt werden.
 
 Die Aufstände werden rasch niedergeschlagen. Insgesamt werden über 3.000 Menschen verhaftet und mehr als 100 Menschen sterben in den Kämpfen. Viele Gewehre können sichergestellt werden. Die Regierung zeigt sich zufrieden mit dem Vorgehen und die Reichswehr kann ihre Zuverlässigkeit unter Beweis stellen.
