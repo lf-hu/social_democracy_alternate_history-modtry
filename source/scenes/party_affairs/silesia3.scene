@@ -1,0 +1,42 @@
+title: Der Dritte Schlesische Aufstand
+new-page: true
+is-card: true
+tags: party_affairs
+view-if: year = 1921 and month = 5
+max-visits: 1
+
+= Der Dritte Schlesische Aufstand
+
+Am 3. Mai beginnen polnische Partisanen einen bewaffneten Aufstand als Reaktion auf das Ergebnis der Volksabstimmung in Oberschlesien. Bald ist ganz Schlesien von Kämpfen zwischen deutschen und polnischen Freiwilligenverbänden erfasst.
+
+Die deutschen Freiwilligenverbände geraten zunehmend unter Druck. Innerhalb der Reichswehr werden Stimmen laut, die eine Unterstützung der deutschen Kämpfer fordern. Womöglich sollten wir ihnen helfen?
+
+- @send_weapons: Wir sollten ihnen Waffen schicken.
+- @send_troops: Wir sollten Truppen schicken, um die Sicherheit der Deutschen zu garantieren.
+- @stay_out: Wir werden uns heraushalten müssen.
+
+@send_weapons
+on-arrival: center_dissent -= 2; labor_strength -= 5; cabinet_popularity -= 1
+
+Die Reichswehr wird die deutschen Freiwilligenverbände mit Waffen und Ausrüstung versorgen. Eine direkte Beteiligung unserer Truppen lässt sich damit zunächst vermeiden.
+
+Die Regierung ist entsetzt über diesen Vorschlag und kann die Waffenlieferung noch im letzten Augenblick verhindern. Die Politisierung innerhalb der Reichswehr nimmt dadurch allerdings nur weiter zu. Viele Offiziere sehen darin einen weiteren Beweis dafür, dass die Regierung die Interessen der Deutschen im Osten nicht ausreichend vertritt.
+
+@send_troops
+on-arrival: center_dissent -= 2; left_dissent -= 4; left_strength += 2; reichswehr_loyality += 1; labor_strength -= 5; cabinet_popularity -= 2; west_relations -= 1
+
+Wir sollten Truppen schicken, um die Sicherheit der Deutschen zu garantieren.
+
+Die Reichswehr wird angewiesen, Truppen nach Schlesien zu entsenden. Offiziell soll die Operation dem Schutz der deutschen Bevölkerung dienen. Dass damit auch die Freiwilligenverbände unterstützt werden, ist kaum zu übersehen.
+
+Selbst viele unserer eigenen Offiziere sind überrascht, diesen Weg einzuschlagen, wenn auch durchaus positiv. Sobald unsere Truppen jedoch eintreffen, fleht uns das Kabinett an, sie umgehend zurückzuschicken. Die internationalen Beziehungen stehen ernsthaft auf dem Spiel, und eine offene militärische Intervention könnte weitreichende Konsequenzen haben.
+
+@stay_out
+subtitle: Historisch korrekt
+on-arrival: reichswehr_loyality -= 1
+
+Wir werden uns heraushalten müssen.
+
+Die Reichswehr darf sich nicht in einen Konflikt hineinziehen lassen, der die ohnehin angespannte internationale Lage weiter verschärfen könnte. Wir müssen uns auf unsere eigentlichen Aufgaben konzentrieren.
+
+Es scheint, dass dies die richtige Entscheidung war, denn eine Intervention hätte vermutlich nur zu weiteren Konflikten geführt. Dennoch sind einige Offiziere im Osten unzufrieden damit, mit ansehen zu müssen, wie deutsche Patrioten in Schlesien sterben.
