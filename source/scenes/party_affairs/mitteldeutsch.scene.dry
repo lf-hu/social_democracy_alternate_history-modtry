@@ -1,0 +1,49 @@
+title: Der Mitteldeutsche Aufstand
+new-page: true
+is-card: true
+tags: party_affairs
+view-if: year = 1921 and month = 3
+max-visits: 1
+
+= Der Mitteldeutsche Aufstand
+
+Während im Osten gefeiert wird, gehen in Mitteldeutschland Arbeiter auf die Straße. Seit dem Kapp-Putsch ist die Region nicht zur Ruhe gekommen. Tausende Waffen sollen sich in den Händen linksradikaler Gruppen befinden.
+
+Schließlich kündigt Carl Severing, der preußische Innenminister, eine Polizeioperation an, um einen bewaffneten Aufstand zu verhindern. Die Folge ist jedoch ein tatsächlicher Aufstand: Am 17. März kommt es nach einem Aufruf der KPD zunächst zu vereinzelten Aktionen, vor allem im Umfeld der Leuna-Werke.
+
+Am 23. März beginnen gewaltsame Auseinandersetzungen in Sachsen, Merseburg, Thüringen und Hamburg. Einen Tag später ruft Ebert den Ausnahmezustand nach Artikel 48 der Weimarer Verfassung für die Provinz Sachsen und Groß-Hamburg aus.
+
+Die KPD reagiert mit einem Aufruf zum Generalstreik. Dieser wird jedoch nur in der Lausitz, Teilen des Ruhrgebiets und Thüringens sowie in Hamburg befolgt.
+
+Wie sollten wir reagieren?
+
+- @coordinate: Wir sollten die Truppen vor Ort mit der Sicherheitspolizei koordinieren lassen.
+- @crackdown: Wir sollten hart gegen die Aufstände vorgehen.
+- @hands_off: Dies ist nicht unser Kampf. Wir werden die Sicherheitspolizei alleine arbeiten lassen.
+
+@coordinate
+on-arrival: cabinet_popularity += 1; center_dissent += 1; rfb_militancy -= 0.1
+
+Die Reichswehr unterstützt die Sicherheitspolizei bei der Durchführung der Operation. Durch die enge Zusammenarbeit können die Aufständischen relativ schnell zurückgedrängt werden.
+
+Die Aufstände werden rasch niedergeschlagen. Insgesamt werden über 3.000 Menschen verhaftet und mehr als 100 Menschen sterben in den Kämpfen. Viele Gewehre können sichergestellt werden. Die Regierung zeigt sich zufrieden mit dem Vorgehen und die Reichswehr kann ihre Zuverlässigkeit unter Beweis stellen.
+
+@crackdown
+on-arrival: center_dissent -= 3; rfb_militancy -= 0.15; grand_coalition_failed = 1; cabinet_popularity -= 1
+
+Wir sollten hart gegen die Aufstände vorgehen.
+
+Die Reichswehr muss entschlossen handeln. Wir sollten die Gelegenheit nutzen, um die bewaffneten Gruppen endgültig zu zerschlagen und möglichst viele ihrer Waffen sicherzustellen.
+
+Für militärische Maßstäbe ist die Operation ein voller Erfolg: Nur 13 Tote auf unserer Seite, mehrere Hundert auf der Gegenseite. Zudem können so gut wie alle Gewehre in der Region sichergestellt werden.
+
+Die Öffentlichkeit reagiert allerdings ungehalten. Solidaritätsstreiks erfassen sogar Teile der SPD-Mitgliedschaft. Insgesamt wird die Aktion zum politischen Debakel für die Parteien der Mitte, die uns dafür verantwortlich machen.
+
+@hands_off
+on-arrival: center_dissent -= 1; labor_dissent += 2; rfb_militancy -= 0.07; cabinet_popularity -= 1
+
+Dies ist nicht unser Kampf. Wir werden die Sicherheitspolizei alleine arbeiten lassen.
+
+Die Reichswehr sollte sich aus diesem Konflikt heraushalten. Die Verantwortung für die Aufrechterhaltung der inneren Ordnung liegt bei der Polizei und den zuständigen zivilen Behörden.
+
+Die Regierung ist von unserer Gleichgültigkeit wenig erfreut. Die Operation, die vermutlich weniger blutig verlaufen wäre, wenn die Reichswehr nicht eingegriffen hätte, zieht sich in die Länge. Erst nach längeren Auseinandersetzungen werden die Aufstände schließlich niedergeschlagen.
