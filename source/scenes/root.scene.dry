@@ -198,6 +198,7 @@ Q.nationalism = 50;
 Q.socialism = 60;
 // pro-republic vs anti-republic
 Q.pro_republic = 59;
+Q.popularity = 0;
 
 Q.emergency_rule = 0;
 
