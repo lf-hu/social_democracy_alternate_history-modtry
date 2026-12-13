@@ -31,8 +31,6 @@ Die Aufstände werden rasch niedergeschlagen. Insgesamt werden über 3.000 Mensc
 @crackdown
 on-arrival: center_dissent -= 3; rfb_militancy -= 0.15; grand_coalition_failed = 1; cabinet_popularity -= 1
 
-Wir sollten hart gegen die Aufstände vorgehen.
-
 Die Reichswehr muss entschlossen handeln. Wir sollten die Gelegenheit nutzen, um die bewaffneten Gruppen endgültig zu zerschlagen und möglichst viele ihrer Waffen sicherzustellen.
 
 Für militärische Maßstäbe ist die Operation ein voller Erfolg: Nur 31 Tote auf unserer Seite, mehrere Hundert auf der Gegenseite. Zudem können so gut wie alle Gewehre in der Region sichergestellt werden.
@@ -41,8 +39,6 @@ Die Öffentlichkeit reagiert allerdings ungehalten. Solidaritätsstreiks erfasse
 
 @hands_off
 on-arrival: center_dissent -= 1; labor_dissent += 2; rfb_militancy -= 0.07; cabinet_popularity -= 1
-
-Dies ist nicht unser Kampf. Wir werden die Sicherheitspolizei alleine arbeiten lassen.
 
 Die Reichswehr sollte sich aus diesem Konflikt heraushalten. Die Verantwortung für die Aufrechterhaltung der inneren Ordnung liegt bei der Polizei und den zuständigen zivilen Behörden.
 
