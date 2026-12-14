@@ -1,0 +1,34 @@
+title: Der Winter ohne Kohle
+new-page: true
+is-card: true
+tags: party_affairs
+view-if: year = 1923 and month = 11
+max-visits: 1
+
+= Der Winter ohne Kohle
+
+Mit der Besetzung des Ruhrgebiets fehlt Deutschland eine seiner wichtigsten Kohlequellen. Durch die steigenden Kohlepreise bleibt vielen Menschen auch die Wärme verwehrt. Gerade in Berlin können sich arme Familien kaum noch Heizmittel leisten, und der harte Winter treibt Obdachlose selbst in die feinsten Etablissements.
+
+Die beheizten Hotels, Restaurants und Cafés wollen diese „Strauchdiebe“ natürlich nicht hineinlassen und scheuchen sie wieder hinaus.
+
+Zwar hat von Seeckt keine politische Position inne, dennoch sind beide Seiten mit Bitten an ihn herangetreten. Da ihm am 8. November die Vollziehende Gewalt übergeben wurde, wäre er durchaus in der Lage, die Situation nach seinen Vorstellungen zu verändern …
+
+- @neutral: Ich werde mich aus politischen Angelegenheiten heraushalten, dies ist Aufgabe des Bürgermeisters.
+- @seeckt_rich: Ich werde eine Verordnung erlassen, nach welcher Gäste, die nichts konsumieren, kein Recht auf die Vorzüge eines Etablissements haben.
+- @seeckt_poor: Ich werde eine Verordnung erlassen, nach welcher die Besitzer eines solchen Etablissements entweder Bedürftige akzeptieren oder schlicht enteignet werden.
+
+@neutral
+
+Diese unpolitische Antwort war zu erwarten. Zwar zeigen sich Angehörige beider Seiten kurzzeitig enttäuscht, jedoch konzentrieren sie sich schnell wieder auf den Bürgermeister und bestürmen ihn mit Bitten.
+
+@seeckt_right
+on-arrival: seeckt_right += 1; popularity -= 0.5
+
+Während sich die besitzende Klasse dankbar zeigt, scheint die Masse der Berliner Bevölkerung ungehalten. Jedoch, war von einem aristokratischen General etwas anderes zu erwarten?
+
+@seeckt_left
+on-arrival: seeckt_left += 1; popularity += 1; spd_relations += 1
+
+Die betroffenen Besitzer scheinen alles andere als glücklich mit dieser radikalen Lösung, während die Berliner Bevölkerung die Ankündigung mit Jubel empfängt. Selbst konservative Parteien erkennen an, dass dieser unkonventionelle Akt womöglich den sozialen Frieden Berlins gewahrt hat.
+
+Unter den Arbeitern Berlins macht sich sogar das Gerücht vom „General in Rot“ breit. Allerdings verebbt es mit der Zeit.
