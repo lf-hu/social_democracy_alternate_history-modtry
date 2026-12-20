@@ -59,3 +59,98 @@ card-image: img/reichstag_2.jpg
 is-deck: true
 
 - #govt_affairs
+
+const boxes = document.querySelectorAll('.scrollable-box');
+if (boxes.length >= 2) {
+    boxes[1].remove();
+}
+Q.last_time_updated = Q.time;
+if (Q.week) Q.last_week_updated = Q.week;
+!}
+on-display: {!
+if (!document.getElementById('news_tab')) {
+    var button = document.createElement('button');
+    button.style.backgroundColor = '#dddddd';
+    button.className = 'tab_button';
+    button.id = 'news_tab';
+    button.textContent = 'View Right-Wing News';
+    button.onclick = function () {
+        toggleNews();
+    };
+    var contentDiv = document.getElementById('content');
+    contentDiv.appendChild(button);
+    const elements = document.querySelectorAll('.dnvp');
+    let hasTextContent = false;
+    elements.forEach(function (element) {
+        if (element.textContent.trim() !== '') {
+            hasTextContent = true;
+        }
+    });
+    if (hasTextContent) {
+        button.style.backgroundColor = 'rgba(255, 0, 0, 0.5)'; // New color
+    } else {
+        button.style.backgroundColor = '#dddddd'; // Original color
+    }
+    document.querySelectorAll('p').forEach(p => {
+        if (!p.textContent.trim()) {
+            p.remove();
+        }
+    });
+}
+
+const scrollableBox = document.querySelector('div.scrollable-box');
+
+if (scrollableBox && !document.getElementById('ok') && Q.stimulation) {
+  const video = document.createElement('video');
+  video.id = 'ok';
+  video.autoplay = true;
+  video.muted = true;
+  video.loop = true;
+  video.style.width = '100%';
+
+  const source = document.createElement('source');
+  source.src = 'img/lol.mp4';
+  source.type = 'video/mp4';
+
+  video.appendChild(source);
+
+  const randomStart = Math.random() * 3198;
+  video.currentTime = randomStart;
+
+  scrollableBox.parentNode.insertBefore(video, scrollableBox);
+}
+
+const boxes = document.querySelectorAll('.scrollable-box');
+if (boxes.length >= 2) {
+    boxes[1].remove();
+}
+!}
+max-cards: 3
+
+#Here, the main deck will be displayed. Clicking on the deck draws a card into your hand. Clicking on a card activates that card.
+
+{!<div class="scrollable-box">!}
+
+{!<p class="both">!}[? if year = 1918 and month = 11: Gerüchte von einem Pakt zwischen Ebert und Groener kursieren. Als einer der wichtigsten Männer in der Reichwehr sind dir die Inhalte bewusst; Loyalität der Reichswehr im Tausch für die Beibehaltung der alten Führungsordnung in der Reichswehr. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1919 and month = 2: Sowjetische Truppen dringen im Osten vor, werden aber vom Grenzschutz erfolgreich zurückgeschlagen. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1919 and month = 3: Dank unserer Vorbereitungen haben wir die Macht der Soldatenräte gebrochen, die Volkswehr größtenteils entwaffnet und Königsberg scheint erstmals gesichert. In Berlin ebben die Straßenkämpfe ebenfalls ab. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1919 and month = 4 and winnig = 0: In der Königsberger Allgemeinen Zeitung hat Winning einen absolut unmöglichen Artikel gegen Versailles geschrieben, verständlich, aber nicht hilfreich, was die Alliierten angeht. Ein paar klare Worte an ihn werden angebracht sein… on-arrival: west_relations -= 1 ) ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1919 and month = 6: Als Antwort auf die alliierten Friedensbestimmungen tritt das Kabinett Bauer zurück. Das neu eingeschworene Kabinett Scheidemann ist gezwungen die Bedingungen konditionslos zu akzeptieren. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1919 and month = 7: Die alliierte Blockade, welche seit 1914 angehalten hat wird am 12. Juni offiziell beendet ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1919 and month = 8: Die Weimarer Verfassung wird von Reichspräsident Ebert als erste demokratische Verfassung unterschrieben und tritt damit in Kraft. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1919 and month = 11: Vor einem parlamentarischen Komitee impliziert Generalfeldmarschall Hindenburg, dass die Niederlage im Großen Krieg nicht durch die Truppe, sondern durch die sogenannte "Heimatfront", die Opposition der Sozialdemokraten herbeigeführt wurde. Seine Aussage hilft der Dolchstoßlegende, Prominenz zu gewinnen. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1920 and month = 1: Der Vertrag von Versailles tritt trotz starkem Widerstand in der Bevölkerung in Kraft. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1920 and month = 7: Die Ostpreußischen Volksentscheide gehen mit einer eindeutigen Mehrheit für einen Verbleib im Deutschen Reich aus. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1920 and month = 8: In Schlesien sind spontan Kämpfe ausgebrochen, sie stehen nicht nur mit dem baldigen Volksentscheid in diesem Raum in Zusammenhang, sondern auch mit dem Kampf um Warschau, welcher gleichzeitig zwischen Sowjets und Polen stattfindet. Deutsche Kräfte hoffen dabei auf das Ende des polnischen Staates. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1920 and month = 10: Deutschland vollzieht den Vollständigen Rückzug des Militärs aus der entmilitarisierten Zone des Rheinlands. ?]{!</p>!}
