@@ -1,0 +1,58 @@
+title: Die Ermordung Walther Rathenaus
+new-page: true
+is-card: true
+tags: party_affairs
+view-if: year = 1922 and month = 6
+max-visits: 1
+
+@death
+
+= Die Ermordung Walther Rathenaus
+
+Neuigkeiten aus Berlin. Ein brutaler Mordanschlag auf das Leben des jüdischen Außenministers Walther Rathenaus wurde verübt … und unglücklicherweise ist er gelungen.
+
+[if rathenau = 1] Wir alle und besonders die Freunde Rathenaus sind in diesem Moment in Gedanken bei seiner Familie und trauern mit ihr.
+
+[if rathenau = 0] Ein großer Teil der deutschen Gesellschaft ist in diesen Momenten in Gedanken bei Rathenaus Familie und trauert mit ihr.
+
+Noch am selben Tag stellt die Polizei die Täterschaft der Organisation Consul fest. Die Armee befindet sich in einer prekären Situation. Der öffentliche Druck gegen sie ist stark, nicht zuletzt, weil ein Hauptverantwortlicher der Organisation Consul der ehemalige Offizier Hermann Ehrhardt ist und in einigen Bataillonen als Antwort auf das Attentat stürmischer Jubel ausgebrochen ist.
+
+Die Reichswehr sollte eine Presseansprache halten.
+
+- @refuse: Nein.
+- @condolence: Ich werde in einem öffentlichen Statement unser Bedauern für die Familie ausdrücken und den Mord verurteilen.
+- @understanding: Ich werde in einem öffentlichen Statement unsere Opposition gegenüber politischer Gewalt, aber auch unser Verständnis für die Frustration der Deutschen ausdrücken.
+- @rathenau_emphasis: Ich werde in einem öffentlichen Statement unsere Freundschaft betonen, sowie meine tiefe Abneigung gegenüber solchen gewaltverherlichenden Gruppierungen. 
+
+@refuse
+
+Nein.
+
+Wie, Nein?!
+
+- @refuse_again: Nein! Ich sehe keinen Grund dazu.
+- @maybe: Vielleicht doch …
+
+@refuse_again
+on-arrival: government_relation -= 2; reichswehr_loyality += 1; labor_dissent += 2
+
+Okay … Das wird kontrovers…
+
+@maybe
+go-to: @death
+
+@condolence
+on-arrival: seeckt_right += 1; ddp_relations -= 5; spd_relations -= 2
+
+Ein politisch vernünftiges und einfaches Statement. Jedoch ist die liberale und linke Presse erzürnt und attackiert die Reichswehr weiter. Währenddessen sind lokale Truppen unzufrieden mit dieser „Bekundung zur Republik“.
+
+@understanding
+on-arrival: labor_strength -= 4; labor_dissent += 5; left_strength += 2; cabinet_popularity -= 1; ddp_relations -= 6; spd_relations -= 4; z_relations -= 2; dnvp_relations += 3; dvp_relations += 2; seeckt_right += 1
+
+Seeckt drückt dein Verständnis für eine Terrorvereinigung aus … Das kommt verständlicherweise bei niemandem gut an und die linke Presse hat einen Feiertag dabei die Reichswehr zu beschimpfen.
+
+@rathenau_emphasis
+
+on-arrival: labor_strength += 1; center_dissent += 5; left_dissent += 2; cabinet_popularity += 1; ddp_relations += 4; spd_relations += 4; z_relations += 2; dnvp_relations -= 2; seeckt_left += 1; reichswehr_loyality -= 1
+
+Seeckt kann in einer feurigen Rede die liberale Presse und sogar sozialistische Blätter zum ersten mal von sich überzeugen und spricht vom Verrat am Vaterland. Die Koalition ist beeindruckt von seiner Solidarität, während Konservative in der Armee von eben dieser beunruhigt sind.
