@@ -14,52 +14,6 @@ max-cards: 4
 
 #Here, the main deck will be displayed. Clicking on the deck draws a card into your hand. Clicking on a card activates that card.
 
-[? if year = 1918 and month = 3 : Das Kaiserreich ist gefallen. Was aus den Flammen entsteht ist noch unklar, aber wir haben entschieden die Sozialdemokraten und ihre Republik pragmatisch zu unterstützen. Vielleicht können wir unsere alte Stärke wiederherstellen...
-
-- @party
-- @govt
-- #advisor
-- @shuffle_leadership_pinned
-
-@main_easy
-set-bg: img/map_2.jpg
-is-hand: true
-on-arrival: {!
-if (Q.advisor_action_timer <= 0) {
-    Q.pinnedCardsDescription = 'Advisors - an action is available.';
-} else if (Q.advisor_action_timer == 1) {
-    Q.pinnedCardsDescription = 'Advisors - next action available in 1 month.';
-} else {
-    Q.pinnedCardsDescription = 'Advisors - next action available in ' + Q.advisor_action_timer + ' months.';
-}
-!}
-max-cards: 4
-
-#Here, the main deck will be displayed. Clicking on the deck draws a card into your hand. Clicking on a card activates that card.
-
-[? if year = 1918 and month = 3 : The war is over for good, but this peace won't hold for long if the peace is unfair... ?]
-
-- @party
-- @govt
-- #advisor
-- @shuffle_leadership_pinned
-
-
-@party
-title: Persönliche Aufgaben
-card-image: img/Vorwaerts_nr_1.png
-is-deck: true
-
-- #party_affairs
-
-@govt
-title: Militärische Aufgaben
-view-if: time >= 6
-card-image: img/reichstag_2.jpg
-is-deck: true
-
-- #govt_affairs
-
 const boxes = document.querySelectorAll('.scrollable-box');
 if (boxes.length >= 2) {
     boxes[1].remove();
@@ -131,6 +85,8 @@ max-cards: 3
 
 {!<div class="scrollable-box">!}
 
+{!<p class="both">!}[? if year = 1918 and month = 3 : Das Kaiserreich ist gefallen. Was aus den Flammen entsteht ist noch unklar, aber wir haben entschieden die Sozialdemokraten und ihre Republik pragmatisch zu unterstützen. Vielleicht können wir unsere alte Stärke wiederherstellen... ?]{!</p>!}
+
 {!<p class="both">!}[? if year = 1918 and month = 11: Gerüchte von einem Pakt zwischen Ebert und Groener kursieren. Als einer der wichtigsten Männer in der Reichwehr sind dir die Inhalte bewusst; Loyalität der Reichswehr im Tausch für die Beibehaltung der alten Führungsordnung in der Reichswehr. ?]{!</p>!}
 
 {!<p class="both">!}[? if year = 1919 and month = 2: Sowjetische Truppen dringen im Osten vor, werden aber vom Grenzschutz erfolgreich zurückgeschlagen. ?]{!</p>!}
@@ -154,3 +110,62 @@ max-cards: 3
 {!<p class="both">!}[? if year = 1920 and month = 8: In Schlesien sind spontan Kämpfe ausgebrochen, sie stehen nicht nur mit dem baldigen Volksentscheid in diesem Raum in Zusammenhang, sondern auch mit dem Kampf um Warschau, welcher gleichzeitig zwischen Sowjets und Polen stattfindet. Deutsche Kräfte hoffen dabei auf das Ende des polnischen Staates. ?]{!</p>!}
 
 {!<p class="both">!}[? if year = 1920 and month = 10: Deutschland vollzieht den Vollständigen Rückzug des Militärs aus der entmilitarisierten Zone des Rheinlands. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1921 and month = 3: Deutschland weigert sich den Bestimmungen der Londoner Konferenz zu fügen. Diese hatte im Januar des Jahres beschlossen, die deutschen Reparationen auf 226 Milliarden Goldmark festzusetzen. Als Antwort auf diese Weigerung besetzen französische Truppen Teile des Rheinlands wie Duisburg und Düsseldorf. <br><br> Der Schlesische Volksentscheid geht mit 60 zu 40 Prozent für einen Verbleib bei Deutschland aus. Das Gebiet wird nun von einem Komitee des Völkerbundes “gerecht” aufgeteilt. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1921 and month = 8: Matthias Erzberger, ehemaliger Finanzminister, Reichskanzler und Unterzeichner des Waffenstillstands, wird von der rechtsextremen Organisation Consul ermordet. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1921 and month = 5: Das Kabinett von Constantin Fehrenbach tritt infolge des Londoner Ultimatums zu Reparationszahlungen zurück. Sein Nachfolger wurde Joseph Wirth, ebenfalls von der Zentrumspartei. Bald darauf werden die Reparationszahlungen notgedrungen vom Reichstag akzeptiert. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1922 and month = 7: Der Reichstag hat das Gesetz zum Schutz der Republik mit einer Zwei-Drittel-Mehrheit ratifiziert. Es entstand als Antwort auf den Mord Rathenaus und enthält Möglichkeiten Ant-Konstitutionelle Parteien und Organisation zu verbieten. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1922 and month = 11: Die NSDAP wird in Preußen, Sachsen, Thüringen und Hamburg verboten. <br><br> Das Kabinett Cuno I ersetzt Kabinett Wirth I, es besteht zum Großteil aus unabhängigen Experten und Ökonomen und wird durch Präsident Ebert ins Amt gehoben. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1920 and month = 1: Die Inflation steigt, inzwischen kostet es 7,525 Mark um einen Dollar zu kaufen. ?]{!</p>!}
+
+{!<p class="both">!}[? if year = 1920 and month = 1: Die Besetzung des Ruhrgebiets durch französische und belgische Truppen beginnt, nachdem Deutschland für zahlungsunfähig erklärt wurde. Zwei Tage später reagiert die deutsche Regierung indem sie zum passiven Wiederstand aufruft. ?]{!</p>!}
+
+- @party
+- @govt
+- #advisor
+- @shuffle_leadership_pinned
+
+@main_easy
+set-bg: img/map_2.jpg
+is-hand: true
+on-arrival: {!
+if (Q.advisor_action_timer <= 0) {
+    Q.pinnedCardsDescription = 'Advisors - an action is available.';
+} else if (Q.advisor_action_timer == 1) {
+    Q.pinnedCardsDescription = 'Advisors - next action available in 1 month.';
+} else {
+    Q.pinnedCardsDescription = 'Advisors - next action available in ' + Q.advisor_action_timer + ' months.';
+}
+!}
+max-cards: 4
+
+#Here, the main deck will be displayed. Clicking on the deck draws a card into your hand. Clicking on a card activates that card.
+
+[? if year = 1918 and month = 3 : The war is over for good, but this peace won't hold for long if the peace is unfair... ?]
+
+- @party
+- @govt
+- #advisor
+- @shuffle_leadership_pinned
+
+
+@party
+title: Persönliche Aufgaben
+card-image: img/Vorwaerts_nr_1.png
+is-deck: true
+
+- #party_affairs
+
+@govt
+title: Militärische Aufgaben
+view-if: time >= 6
+card-image: img/reichstag_2.jpg
+is-deck: true
+
+- #govt_affairs
+
