@@ -121,9 +121,9 @@ max-cards: 3
 
 {!<p class="both">!}[? if year = 1922 and month = 11: Die NSDAP wird in Preußen, Sachsen, Thüringen und Hamburg verboten. <br><br> Das Kabinett Cuno I ersetzt Kabinett Wirth I, es besteht zum Großteil aus unabhängigen Experten und Ökonomen und wird durch Präsident Ebert ins Amt gehoben. ?]{!</p>!}
 
-{!<p class="both">!}[? if year = 1920 and month = 1: Die Inflation steigt, inzwischen kostet es 7,525 Mark um einen Dollar zu kaufen. ?]{!</p>!}
+{!<p class="both">!}[? if year = 1923 and month = 1: Die Inflation steigt, inzwischen kostet es 7.525 Mark um einen Dollar zu kaufen. <br><br> Die Besetzung des Ruhrgebiets durch französische und belgische Truppen beginnt, nachdem Deutschland für zahlungsunfähig erklärt wurde. Zwei Tage später reagiert die deutsche Regierung indem sie zum passiven Wiederstand aufruft. ?]{!</p>!}
 
-{!<p class="both">!}[? if year = 1920 and month = 1: Die Besetzung des Ruhrgebiets durch französische und belgische Truppen beginnt, nachdem Deutschland für zahlungsunfähig erklärt wurde. Zwei Tage später reagiert die deutsche Regierung indem sie zum passiven Wiederstand aufruft. ?]{!</p>!}
+{!<p class="both">!}[? if year = 1923 and month = 6: Ein US-Dollar kostet nun 160.400 Mark ?]{!</p>!}
 
 - @party
 - @govt
