@@ -1,0 +1,23 @@
+title: Game Over.
+new-page: true
+go-to: eg_menu
+on-arrival: {!
+Q.game_over = 1; !}
+
+@eg_menu
+
+= Abschied
+
+Die Regierung sieht sich gezwungen das Ultimatum zu akzeptieren um einen weiteren Militär-Coup zu verhindern.
+
+Ein konservativer General wird Chef der Heeresleitung während Seeckt einen zwar theoretisch ehrenvollen aber doch persönlich schmachvollen Abschied einreichen muss. Er verlässt die Armee zusammen mit vielen seiner Anhängern welche aus Solidarität zurücktreten. Die Reichswehr-Reformen sind fehlgeschlagen.
+
+
+- @retireunc: Zeit für den Ruhestand
+
+@retireunc
+
+Seeckt verbringt den Rest seines Lebens in Deutschland, seine Reputation stark geschädigt durch die letzte Woche seiner Amtszeit. Spät in seinem Leben schreibt er seine Memoiren nieder, welche nur von wenigen Interresierten gelesen werden. Die Republik steht vor ihrem Einsturz, denn die Armee ist ihr gegenüber nun offen feindlich eingestellt.
+
+@end_game
+game-over: true
