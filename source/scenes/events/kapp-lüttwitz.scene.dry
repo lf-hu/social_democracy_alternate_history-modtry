@@ -1,0 +1,149 @@
+title: Der Kapp-Putsch
+new-page: true
+is-card: true
+tags: party_affairs
+view-if: year = 1920 and month = 3
+max-visits: 1
+
+= Der Kapp-Putsch
+
+Am 29. Februar 1920 gibt Reichswehrminister Gustav Noske den Befehl, die Marinebrigade Ehrhardt aufzulösen, um den Bestimmungen Versailles nachzukommen. Die Brigade, so wie viele weitere Armee-Bataillone, weigert sich, einer Auflösung Folge zu leisten und wirkt wie viele weitere der 300.000 demobilisierten Soldaten als Freikorps weiter.
+
+Als Antwort auf die Auflösung der Brigade hält General Lüttwitz am folgenden Tag eine Militärparade ohne den Minister ab, auf welcher er erklärt: „Ich werde nicht dulden, dass mir eine solche Kerntruppe in einer so gewitterschwülen Zeit zerschlagen wird.“
+
+Er droht damit offen gegen die Regierung und zeigt Bereitschaft zum Ungehorsam. In der Folge nimmt Lüttwitz, während Noske Putschgerüchte ignoriert, Kontakt zu wichtigen Politikern der DVP und DNVP auf und unterrichtet sie von seinem Putschplan.
+
+Laut Lüttwitz sollen neue Wahlen unter besseren Umständen für die Rechten sowie direkte Wahlen zum Reichspräsidenten stattfinden. Seine Kontaktpartner Heinze (DVP) und Hergt (DNVP) fordern ihn auf, seine Putschpläne vorerst zurückzustellen. Der von beiden Fraktionen am 9. März eingebrachte Entschließungsantrag in diese Richtung findet jedoch keine Mehrheit.
+
+- @march10: 10. März
+
+@march10
+
+Am darauffolgenden Tag findet ein Gespräch zwischen Ebert und Lüttwitz statt, in welchem letzterer die Rücknahme des Auflösungsbefehls gegenüber der Brigade Ehrhardt fordert und auf seinen politischen Forderungen beharrt, aber abgewiesen wird. Stattdessen weist Ebert Lüttwitz an, seinen Rücktritt von der Armee innerhalb der nächsten 24 Stunden einzureichen.
+
+- @march11: 11. März
+
+@march11
+
+Auch am nächsten Tag liegt dem Reichspräsidenten kein Rücktritt vor, woraufhin er Lüttwitz offiziell unter Disposition (Rücktritt mit voller Pension) stellt. Dieser ist währenddessen bereits auf dem Weg zur Marinebrigade Ehrhardt. Sobald angekommen, ruft er mit Ehrhardt den „Marsch auf Berlin“ aus.
+
+Wenig später informiert er die Verschwörergruppe der „Nationalen Einheit“ um Kapp, Waldemar Pabst und Ludendorff. Am Sonnabend sollen sie die Regierung übernehmen.
+
+- @march12: 12. März
+
+@march12
+
+Gerüchte kursieren in der Reichshauptstadt Berlin. Berliner Abendzeitungen bringen Meldungen über einen möglichen Putsch der Brigade Ehrhardt und die Regierung ist nervös. Noske ordnet zwei Regimenter Sicherheitspolizei und ein Regiment Reichswehr in das Regierungsviertel ab. Die Regimentsoffiziere sind gespalten und haben teilweise Loyalitäten auf gegnerischer Seite.
+
+- @night13: Nacht auf den 13. März
+
+@night13
+
+In der Nacht fällt die Brigade Ehrhardt in Richtung Berlin in Marsch. Ein großer Teil der Soldaten trägt ein weiß gemaltes Hakenkreuz, das Zeichen der völkischen Bewegung, auf dem Helm.
+
+Um 23 Uhr wird die Regierung in Berlin über den Anmarsch der Brigade Ehrhardt informiert. Sofort ruft Noske eine Kommandeurssitzung ein. Die drei Kompanien, welche das Regierungsviertel schützen sollten, weigern sich offiziell, Noskes Befehl Folge zu leisten.
+
+Inzwischen ruft Reichspräsident Ebert die Regierung zu einer eiligen Kabinettssitzung ein. Es wird mehrheitlich beschlossen, dass die Regierung aus Berlin fliehen und ein Aufruf zum Generalstreik erfolgen soll. Dieser wird jedoch nur von sozialdemokratischen Ministern unterschrieben. Um 6:15 Uhr wird die Sitzung unterbrochen und die Regierung, bis auf Justizminister Eugen Schiffer von der DDP, flieht aus Berlin.
+
+- @flight: Die Flucht
+
+@flight
+
+Die sozialdemokratischen Mitglieder der Regierung begeben sich zunächst nach Dresden, in der Hoffnung, bei dem dortigen Wehrkreisoffizier Georg Maercker sicher zu sein. Dieser hatte jedoch bereits über ein Telegramm aus Berlin den Befehl erhalten, die Minister bei ihrer Ankunft in „Schutzhaft“ zu nehmen.
+
+Durch die zufällige Anwesenheit des Fraktionsvorsitzenden der DVP, Rudolf Heinze, kann Maercker von seinem Vorhaben abgebracht werden. Dennoch reisen die Kabinettsmitglieder weiter in das friedliche Stuttgart.
+
+Dort hält Noske eine Besprechung mit dem Chef der Heeresleitung Walther Reinhardt und dem Chef des Truppenamtes Hans von Seeckt ab, um ein militärisches Vorgehen zu besprechen.
+
+- @neutral: Reichswehr schießt nicht auf Reichswehr!
+- @intervention: Reichswehr schießt nicht auf Reichswehr, aber sie steht hinter mir und damit hinter ihnen!
+- @threat: Lieber würden die Soldaten mit Lüttwitz marschieren als mit Ihnen!
+
+@neutral
+on-arrival: kapp-putsch = 1; cabinet_popularity -= 2
+
+Zwar argumentiert Reinhardt weiter für ein militärisches Eingreifen, doch deine Äußerung trägt Gewicht. Alleine kann er nichts ausrichten. Das Kabinett ist enttäuscht, doch du hast gute Gründe, denn eine Intervention würde die Integrität der Armee, die du in den letzten Monaten aufgebaut hast, vermutlich vernichten.
+
+Viele Offiziere sympathisieren offen mit Lüttwitz und eine Intervention könnte offene Revolten der Soldaten mit sich ziehen. Niemand will einen Bürgerkrieg. Und so verlässt Noske ohne Rückhalt der Armee den Raum.
+
+@intervention
+view-if: seeckt_left > 2
+on-arrival: kapp-putsch = 2; center_dissent += 4
+
+- @intervention_loyal: Die Reichswehr steht hinter der Regierung.
+- @intervention_disloyal: Die Reichswehr ist nicht loyal genug.
+
+@intervention_loyal
+view-if: reichswehr_loyality > 0.8
+on-arrival: reichswehr_loyality -= 0.2
+
+Du argumentierst für eine militärische Intervention auf Seiten der Regierung, welche jedoch so gewaltlos wie möglich vor sich gehen soll. Große, loyale Truppenteile sollen auf Berlin marschieren, während ein Generalstreik initiiert wird. Eine Generalamnestie für die putschenden Soldaten wird erlassen, während Offiziere in Gewahrsam genommen werden.
+
+Noske und Reinhardt stellen sogar noch radikalere Konzepte vor, aber deines wird schlussendlich durchgesetzt. Mit diesem Eingriff machst du dir viele Feinde im konservativen Teil der Reichswehr und es steht nicht fest, ob die Integrität der Armee nach einem solchen Eingreifen noch existent sein wird.
+
+- @end_intervention: Das Ende des Putsches
+
+@intervention_disloyal
+view-if: reichswehr_loyality <= 0.8
+
+Du argumentierst für eine militärische Intervention auf Seiten der Regierung, welche jedoch so gewaltlos wie möglich vor sich gehen soll. Große, loyale Truppenteile sollen auf Berlin marschieren, während ein Generalstreik initiiert wird. Eine Generalamnestie für die putschenden Soldaten wird erlassen, während Offiziere in Gewahrsam genommen werden.
+
+Noske und Reinhardt stellen sogar noch radikalere Konzepte vor, aber deines wird schlussendlich durchgesetzt. Mit diesem Eingriff machst du dir viele Feinde im konservativen Teil der Reichswehr und es steht nicht fest, ob die Integrität der Armee nach einem solchen Eingreifen noch existent ist...
+
+go-to: end-kapp
+
+@end_intervention
+
+Noch am Vormittag rufen die SPD, die USPD, den Allgemeinen Deutschen Gewerkschaftsbund (ADGB) und die Arbeitsgemeinschaft freier Angestelltengewerkschaften (AfA) einen Generalstreik aus. Ihnen folgt die KPD einen Tag später.
+
+Währenddessen solidarisieren sich die Mitglieder der DNVP mit den Putschisten und unterstützen sie zum Teil aktiv. Auch Teile des rechten Flügels der DVP sympathisieren mit den Putschisten.
+
+In den folgenden Tagen gelingt es den Putschisten, auch durch Arbeiteraufstände direkt in Berlin, nicht an der Macht zu bleiben. Der Generalstreik selbst in der Berliner Bürokratie zersetzt jegliche Handlungsmöglichkeit der Putschregierung. In Berlin gibt es keinen Eisenbahnverkehr, keine Busse, keine Post, keine Telefonvermittlung, keine Zeitungen, kein Wasser, kein Gas oder elektrisches Licht. Alle Fabriken und alle Behörden sind geschlossen.
+
+Am 15. März rücken die Truppen der Wehrkreise IV, V und IX in Berlin ein und umstellen die Reichskanzlei. Die putschenden Soldaten kapitulieren demoralisiert, ohne einen Schuss zu feuern. Ludendorff, Kapp und Lüttwitz sind unter den Namen, die verhaftet werden. Dennoch bekommen sie von reaktionären Gerichten meist leichte Strafen, Ludendorff geht ohne Strafe aus.
+
+Bis zum 23. März erreicht der Generalstreik zwar einige Begünstigungen, jedoch in abgeschwächter Form. Noske muss aufgrund seiner laut linken Stimmen verfehlten Militärpolitik zurücktreten und wird in der neuen Müller-Regierung unter SPD-Führung nicht wieder aufgenommen. In Solidarität mit ihm tritt auch Reinhardt zurück. In Folge wird Seeckt zum Chef der Heeresleitung ernannt.
+
+- @reactions_intervention: Reaktionen
+
+@reactions_intervention
+on-arrival: spd_relations -= 1
+
+Als Reaktion auf den missglückten Putsch baut sich in der SPD ein neuer und stärkerer antimilitaristischer Sentiment auf, nur abgeschwächt durch die Kooperation des Führungsstabs nach dem Putsch.
+
+Gegen die neue Heeresleitung werden starke Vorwürfe erhoben, doch Ebert kann zusammen mit anderen Mitgliedern des Kabinetts den Vorwärts (die sozialdemokratische Tageszeitung) auf Linie bringen und Anschuldigungen gegen Seeckt und andere Mitglieder des Führungsstabs beschränken sich auf lokale Papiere und kommunistische Blätter.
+
+@threat
+view-if: seeckt_left > 0
+on-arrival: kapp-putsch = 1; cabinet_popularity -= 3
+
+Dies mag zwar wahr sein, aber in einem so aufgeheizten Zustand ist eine solche Feststellung eher als eine Drohung wahrzunehmen. Durch diese Aussage verlierst du stark an Image unter republikanischen Vertretern, welche dich dennoch im Dienst lassen, da sie wissen, dass eine Entlassung den Putsch nur weiter legitimieren würde.
+
+- @end_threat: Das Ende des Putsches
+
+@end_threat
+
+Noch am Vormittag rufen die SPD, die USPD, den Allgemeinen Deutschen Gewerkschaftsbund (ADGB) und die Arbeitsgemeinschaft freier Angestelltengewerkschaften (AfA) einen Generalstreik aus. Ihnen folgt die KPD einen Tag später.
+
+Währenddessen solidarisieren sich die Mitglieder der DNVP mit den Putschisten und unterstützen sie zum Teil aktiv. Auch Teile des rechten Flügels der DVP sympathisieren mit den Putschisten.
+
+In den folgenden Tagen gelingt es den Putschisten, auch durch Arbeiteraufstände direkt in Berlin, nicht an der Macht zu bleiben. Der Generalstreik selbst in der Berliner Bürokratie zersetzt jegliche Handlungsmöglichkeit der Putschregierung. In Berlin gibt es keinen Eisenbahnverkehr, keine Busse, keine Post, keine Telefonvermittlung, keine Zeitungen, kein Wasser, kein Gas oder elektrisches Licht. Alle Fabriken und alle Behörden sind geschlossen.
+
+Am 17. März flieht Kapp schließlich nach Schweden. Lüttwitz wird an den Verhandlungstisch gezwungen. Verhandlungen, geführt vom Justizminister Eugen Schiffer, erreichen eine Generalamnestie und das Ende des Putsches.
+
+In der Folge erreicht der Generalstreik zwar einige Begünstigungen, jedoch in abgeschwächter Form. Noske muss aufgrund seiner verfehlten Militärpolitik zurücktreten und wird in der neuen Müller-Regierung unter SPD-Führung nicht wieder aufgenommen. In Solidarität mit ihm tritt auch Reinhardt zurück. In Folge wird Seeckt zum Chef der Heeresleitung ernannt.
+
+- @reactions_threat: Reaktionen
+
+@reactions_threat
+on-arrival: spd_relations -= 4
+
+Als Reaktion auf den missglückten Putsch baut sich in der SPD ein neuer und stärkerer antimilitaristischer Sentiment auf.
+
+Gegen die neue Heeresleitung werden starke Vorwürfe erhoben. So schreibt der Vorwärts (die sozialdemokratische Tageszeitung) am 25. März, dass der Putsch gezeigt habe, dass der Generalstab vollständig reaktionär sei und beseitigt und ersetzt werden müsse. Weitere Kritik kommt von Scheidemann, der die Neutralität der Reichswehr verdammt, und kommunistischen Blättern, welche einen noch stärkeren antimilitaristischen Standpunkt vertreten.
+
+@end-kapp
+
+Es stellt sich schnell heraus, dass eine militärische Intervention ein massiver Fehler war, denn in Reaktion auf den Befehl entstehen vielerorts Armeerevolten und einige Offiziere, welche zuvor neutral waren, stellen sich unter Druck von unten auf Lüttwitz' Seite.
+
+Das Reich versinkt in einem Bürgerkrieg, während die Wirtschaft durch den Generalstreik von SPD bis KPD zugrunde geht. Seeckts Zukunft ist ungewiss, ein Anschlag auf ihn ist zu erwarten, da er die Armee „verraten“ hat.
